@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="565" height="198" viewBox="0 0 565 198" font-family="Arial, Helvetica, sans-serif" font-size="23">
+  <style>
+    .ink { fill: #253435 } .track { stroke: #DBCFC9 } .bar { stroke: #00775C }
+    @media (prefers-color-scheme: dark) {
+      .ink { fill: #F1F8F5 } .track { stroke: #2B4347 } .bar { stroke: #71F1C3 }
+    }
+  </style>
+  <text class="ink" x="0" y="27" font-weight="700">React</text>
+  <path class="track" d="M169 19h294" fill="none" stroke-width="6" stroke-linecap="round"/>
+  <path class="bar" d="M169 19h131.53" fill="none" stroke-width="6" stroke-linecap="round"/>
+  <text class="ink" x="558" y="27" text-anchor="end">44.7%</text>
+  <text class="ink" x="0" y="66" font-weight="700">Next.js</text>
+  <path class="track" d="M169 58h294" fill="none" stroke-width="6" stroke-linecap="round"/>
+  <path class="bar" d="M169 58h85.11" fill="none" stroke-width="6" stroke-linecap="round"/>
+  <text class="ink" x="558" y="66" text-anchor="end">28.9%</text>
+  <text class="ink" x="0" y="105" font-weight="700">Express</text>
+  <path class="track" d="M169 97h294" fill="none" stroke-width="6" stroke-linecap="round"/>
+  <path class="bar" d="M169 97h38.68" fill="none" stroke-width="6" stroke-linecap="round"/>
+  <text class="ink" x="558" y="105" text-anchor="end">13.2%</text>
+  <text class="ink" x="0" y="144" font-weight="700">Tailwind CSS</text>
+  <path class="track" d="M169 136h294" fill="none" stroke-width="6" stroke-linecap="round"/>
+  <path class="bar" d="M169 136h7.74" fill="none" stroke-width="6" stroke-linecap="round"/>
+  <text class="ink" x="558" y="144" text-anchor="end">2.6%</text>
+  <text class="ink" x="0" y="183" font-weight="700">Flask</text>
+  <path class="track" d="M169 175h294" fill="none" stroke-width="6" stroke-linecap="round"/>
+  <path class="bar" d="M169 175h7.74" fill="none" stroke-width="6" stroke-linecap="round"/>
+  <text class="ink" x="558" y="183" text-anchor="end">2.6%</text>
+</svg>
