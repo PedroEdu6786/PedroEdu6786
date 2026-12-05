@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="160" viewBox="0 0 880 160">
+  <rect width="880" height="160" fill="#101D24"/>
+  <defs>
+    <path id="trace" d="M-20 121 C83 121 89 107 164 107 S246 130 311 130 S401 72 451 72 S500 99 541 99 S593 47 640 47 S688 64 726 64 S796 19 903 19"/>
+  </defs>
+  <g fill="none" stroke="#23464A" stroke-width="2">
+    <use href="#trace" transform="translate(0 -52)"/>
+    <use href="#trace" transform="translate(0 -39)"/>
+    <use href="#trace" transform="translate(0 -26)"/>
+    <use href="#trace" transform="translate(0 -13)"/>
+    <use href="#trace" transform="translate(0 13)"/>
+    <use href="#trace" transform="translate(0 26)"/>
+    <use href="#trace" transform="translate(0 39)"/>
+    <use href="#trace" transform="translate(0 52)"/>
+  </g>
+  <use href="#trace" fill="none" stroke="#65E6CE" stroke-width="3"/>
+  <g fill="#101D24" stroke="#65E6CE" stroke-width="3">
+    <circle cx="164" cy="107" r="6"/>
+    <circle cx="451" cy="72" r="6"/>
+    <circle cx="640" cy="47" r="6"/>
+  </g>
+</svg>
